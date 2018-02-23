@@ -2,7 +2,7 @@ Welcome to the Bemmaor_Zheng-Social_Media wiki!
 
 On this site, you can find: 
 
- - a synthetic data set which has been created from the estimates of the Bass model for the US (plus random error)
+ - a synthetic data set which has been created from the estimates of the Bass model for the US (plus random error): Nt/10^6 - Nt-1/10^6 + Std Normal deviate with mean 0 and SD = 0.1
  - the code in R that was used in the manuscript to compute the measures of forecasting accuracy of the four diffusion models + model with naive trend and model with seasonality  
  - the output of the code for the synthetic data set (.csv). Pooled medians and geometric means of the absolute percentage errors (ape's) are as follows: 
                                    Pooled median  Pooled geometric mean 
