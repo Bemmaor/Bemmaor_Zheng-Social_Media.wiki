@@ -11,7 +11,7 @@ On this site, you can find:
  Shifted Gompertz (alpha = Inf)
  G/SG(alpha)
  Model with naive trend
- Model with seasonaldifferences  
+ Model with seasonal differences  
 
  - the nonlinear least square parameter estimates of the four models for the synthetic data set (.pdf). 
 
