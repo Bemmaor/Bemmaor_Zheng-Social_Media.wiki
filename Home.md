@@ -6,12 +6,14 @@ On this site, you can find:
  - the code in R that was used in the manuscript to compute the measures of forecasting accuracy of the four diffusion models + model with naive trend and model with seasonality  
  - the output of the code for the synthetic data set (.csv). Pooled medians and geometric means of the absolute percentage errors (ape's) are as follows: 
                                    Pooled median  Pooled geometric mean 
- G/SG(alpha = 0.5) 
+ G/SG(alpha = 0.5)                        
  Bass (alpha = 1.0)
  Shifted Gompertz (alpha = Inf)
  G/SG(alpha)
  Model with naive trend
  Model with seasonal differences  
+
+The model with naive trend performs relatively well compared to the Bass model. This result is consistent with that obtained in the manuscript. 
 
  - the nonlinear least square parameter estimates of the four models for the synthetic data set (.pdf). 
 
