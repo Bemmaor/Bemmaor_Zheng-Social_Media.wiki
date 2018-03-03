@@ -10,4 +10,4 @@ On this site, you can find:
   
 - myfunctions.R and utilities.R that are useful for running the code. They both need to be uploaded along with the .csv data file.  
 
-Reference: Bemmaor, Albert C. and Li Zheng (2018), "The diffusion of mobile social networking: Further study,"  Working Paper, ESSEC Business School, Cergy-Pontoise.  
+Reference: Bemmaor, Albert C. and Li Zheng (2018), "The diffusion of mobile social networking: Further analysis,"  Working Paper, ESSEC Business School, Cergy-Pontoise.  
