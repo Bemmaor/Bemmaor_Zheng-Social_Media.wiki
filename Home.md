@@ -1,6 +1,6 @@
 Welcome to the Bemmaor_Zheng-Social_Media wiki!
 
-On this site, you can find: 
+On this site, the user can find: 
 
  - a synthetic data set which has been created from the estimates of the Bass model for the US (plus random error): Xt = Nt/10^6 - Nt-1/10^6 + Std Normal deviate with mean 0 and SD = 0.1 where Nt is the number of unique and active MSN users in month t. 
  - the code in R that was used in the manuscript to compute the measures of forecasting accuracy of the four diffusion models + model with naive trend and model with seasonality  
